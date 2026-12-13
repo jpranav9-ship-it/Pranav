@@ -1,4 +1,4 @@
-const baseUrl = 'https://routeprospect.com';
+const baseUrl = 'https://www.routeprospect.com';
 
 export default function sitemap() {
   const pages = [
