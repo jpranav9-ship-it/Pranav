@@ -5,6 +5,6 @@ export default function robots() {
       allow: '/',
       disallow: ['/api/', '/dashboard', '/signin'],
     },
-    sitemap: 'https://routeprospect.com/sitemap.xml',
+    sitemap: 'https://www.routeprospect.com/sitemap.xml',
   };
 }
